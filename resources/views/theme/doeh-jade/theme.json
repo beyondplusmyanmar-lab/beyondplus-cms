@@ -1,0 +1,224 @@
+{
+    "id": "doeh-jade",
+    "type": "theme",
+    "name": "DOEH Jade",
+    "description": "A calm jade shop for DOEH, matching the Jade look of the DOEH apps: white header with a round search, a jade banner band, round category icons, soft rounded product cards and a bottom bar on phones, on the same ordering pages as the other DOEH themes (shop, cart, order). Shop content settings are shared with DOEH Mart, so switching keeps them. Products, prices and orders come from DOEH; nothing here computes a price.",
+    "description_mm": "DOEH app များ၏ Jade ပုံစံနှင့် ကိုက်ညီသော စိမ်းပြာရောင် ဈေးဆိုင် — အဖြူရောင် header နှင့် အဝိုင်း ရှာဖွေရန်၊ စိမ်းပြာ banner၊ အဝိုင်း အမျိုးအစား icon များ၊ ထောင့်ဝိုင်း ကုန်ပစ္စည်း card များနှင့် ဖုန်းတွင် အောက်ခြေ bar။ ကုန်ပစ္စည်း၊ ဈေးနှုန်းနှင့် အော်ဒါများကို DOEH မှ ရယူသည်။",
+    "version": "1.0.0",
+    "author": "Beyond Plus",
+    "homepage": "https://github.com/beyondplusmyanmar-lab/beyondplus-cms",
+    "license": "MIT",
+    "minCmsVersion": "2.0.0",
+    "requires": [
+        "doeh-identity",
+        "doeh-commerce",
+        "doeh-commerce-storefront"
+    ],
+    "commerce_views": [
+        "shop",
+        "cart",
+        "order"
+    ],
+    "fulfillment_types": [
+        "pickup",
+        "delivery"
+    ],
+    "settings": [
+        {
+            "group": "Shop",
+            "name": "mt_name",
+            "label": "Shop name",
+            "type": "text",
+            "default": "",
+            "placeholder": "Defaults to your site name"
+        },
+        {
+            "group": "Shop",
+            "name": "mt_logo",
+            "label": "Logo",
+            "type": "image",
+            "default": "",
+            "help": "Shown in the header instead of the name. Uploads path or full URL; about 36px tall on the white header."
+        },
+        {
+            "group": "Shop",
+            "name": "mt_strip_note",
+            "label": "Top strip note",
+            "type": "text",
+            "default": "",
+            "placeholder": "Order online, pick up or get it delivered"
+        },
+        {
+            "group": "Banner",
+            "name": "mt_hero_title",
+            "label": "Banner headline",
+            "type": "text",
+            "default": "",
+            "placeholder": "Defaults to your shop name"
+        },
+        {
+            "group": "Banner",
+            "name": "mt_hero_sub",
+            "label": "Banner subtitle",
+            "type": "textarea",
+            "default": "",
+            "placeholder": "Quality products, ready when you are."
+        },
+        {
+            "group": "Banner",
+            "name": "mt_hero_cta",
+            "label": "Banner button label",
+            "type": "text",
+            "default": "",
+            "placeholder": "Shop now"
+        },
+        {
+            "group": "Categories",
+            "name": "mt_categories_json",
+            "label": "Category shortcuts",
+            "type": "repeater",
+            "add_label": "Add category",
+            "help": "Each tile opens the shop filtered by its search word (matched against product names and SKUs). Icons are Bootstrap Icons names, e.g. bi-cup-hot.",
+            "fields": [
+                {
+                    "name": "icon",
+                    "label": "Icon",
+                    "type": "text",
+                    "col": 3,
+                    "default": "bi-tag"
+                },
+                {
+                    "name": "name",
+                    "label": "Name",
+                    "type": "text",
+                    "col": 5
+                },
+                {
+                    "name": "q",
+                    "label": "Search word",
+                    "type": "text",
+                    "col": 4
+                }
+            ],
+            "default": [
+                {
+                    "icon": "bi-phone",
+                    "name": "Electronics",
+                    "q": ""
+                },
+                {
+                    "icon": "bi-bag",
+                    "name": "Fashion",
+                    "q": ""
+                },
+                {
+                    "icon": "bi-house",
+                    "name": "Home",
+                    "q": ""
+                },
+                {
+                    "icon": "bi-heart",
+                    "name": "Beauty",
+                    "q": ""
+                },
+                {
+                    "icon": "bi-cup-hot",
+                    "name": "Grocery",
+                    "q": ""
+                },
+                {
+                    "icon": "bi-controller",
+                    "name": "Toys",
+                    "q": ""
+                }
+            ]
+        },
+        {
+            "group": "Sections",
+            "name": "mt_show_categories",
+            "label": "Show the category shortcuts",
+            "type": "checkbox",
+            "default": "yes"
+        },
+        {
+            "group": "Sections",
+            "name": "mt_show_services",
+            "label": "Show the service strip",
+            "type": "checkbox",
+            "default": "yes",
+            "help": "Pickup, delivery (only when the shop offers it), payment and order tracking."
+        },
+        {
+            "group": "Sections",
+            "name": "mt_payment_note",
+            "label": "Payment note",
+            "type": "text",
+            "default": "",
+            "placeholder": "Pay when you collect"
+        },
+        {
+            "group": "Contact",
+            "name": "mt_phone",
+            "label": "Phone",
+            "type": "text",
+            "default": ""
+        },
+        {
+            "group": "Contact",
+            "name": "mt_email",
+            "label": "Email",
+            "type": "text",
+            "default": ""
+        },
+        {
+            "group": "Contact",
+            "name": "mt_address",
+            "label": "Address",
+            "type": "textarea",
+            "default": ""
+        },
+        {
+            "group": "Social links",
+            "name": "mt_social_facebook",
+            "label": "Facebook URL",
+            "type": "text",
+            "default": ""
+        },
+        {
+            "group": "Social links",
+            "name": "mt_social_instagram",
+            "label": "Instagram URL",
+            "type": "text",
+            "default": ""
+        },
+        {
+            "group": "Social links",
+            "name": "mt_social_tiktok",
+            "label": "TikTok URL",
+            "type": "text",
+            "default": ""
+        },
+        {
+            "group": "Colours",
+            "name": "jd_color_primary",
+            "label": "Primary",
+            "type": "color",
+            "default": "#0f766e"
+        },
+        {
+            "group": "Colours",
+            "name": "jd_color_primary_dark",
+            "label": "Primary (dark)",
+            "type": "color",
+            "default": "#0b5a52"
+        },
+        {
+            "group": "Colours",
+            "name": "jd_color_soft",
+            "label": "Soft background",
+            "type": "color",
+            "default": "#e3f1ef",
+            "help": "Behind chips, selected choices and the round category icons."
+        }
+    ]
+}
